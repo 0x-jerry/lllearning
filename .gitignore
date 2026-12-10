@@ -1,3 +1,8 @@
-/target
-/node_modules
-/dist
+/build/
+/dist/
+/.mygo/
+node_modules/
+*.exe
+*.log
+/dist-test/
+*.syso

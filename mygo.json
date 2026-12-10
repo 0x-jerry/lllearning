@@ -1,0 +1,12 @@
+{
+  "name": "lllearning",
+  "slug": "lllearning",
+  "identifier": "com.example.lllearning",
+  "version": "0.1.0",
+  "icon": "resources/icon.png",
+  "fileAssociations": [
+    { "ext": ["md", "markdown", "mdx"], "name": "Markdown Document", "mimeType": "text/markdown" },
+    { "ext": ["txt", "rs", "go", "py", "js", "ts", "json", "toml", "yaml", "yml", "sh", "css", "html"], "name": "Text Document", "mimeType": "text/plain" }
+  ],
+  "linux": { "categories": ["Utility"], "webview": true }
+}

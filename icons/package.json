@@ -1,0 +1,15 @@
+{
+  "name": "lllearning-icon-generators",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "bun src/lucide.ts && bun src/devicons.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@lucide/icons": "1.83.0",
+    "@types/bun": "latest",
+    "devicon": "2.18.0",
+    "typescript": "^7"
+  }
+}
